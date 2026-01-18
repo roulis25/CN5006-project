@@ -1,0 +1,7 @@
+Professor
+email: prof@t.gr
+pass: profad
+
+Student
+email: stud@t.gr
+pass: studad
